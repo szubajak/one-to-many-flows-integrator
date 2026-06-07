@@ -1,5 +1,5 @@
 # OneToManyMultiFlowsIntegrator  
-A clean .NET Core template for integrating with many providers using many flows
+A clean .NET 10 template for integrating with many providers using many flows
 
 **OneToManyMultiFlowsIntegrator** is a lightweight template that helps you build **modular, testable, multi‑provider integrations** in .NET Core.  
 It is designed for real-world scenarios where your system must support **multiple external providers** and **multiple business flows**, each with different capabilities, request/response formats, and rules.
@@ -34,6 +34,10 @@ This structure makes it easy to:
 - Add new flows  
 - Add new providers  
 - Test each provider/flow combination independently  
+
+* Flow has it's own controller with requestDto and responseDto to decompose logic and simplify development and collaboration
+* Flow can support 1 or more handlers based on requested provider
+* Request handlers are registered using .NET 10 build-in service container, based on provider
 
 ---
 
